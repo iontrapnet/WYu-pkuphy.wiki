@@ -1,5 +1,3 @@
-12月第一周周报
-
 
 想要做一个具有高频率（40--50M），高电压输出（10^2--10^3V），低功耗（~mW），体积较小的电路。作为RF。
 ![circus](https://github.com/iontrapnet/WYu-pkuphy/blob/master/blatt%20circus.png)
