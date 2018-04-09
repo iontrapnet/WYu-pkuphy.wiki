@@ -1,5 +1,6 @@
 关于lowpass filter
-1、之前的滤波电路取得不错的滤波效果。可以用！
+1、之前的滤波电路取得不错的滤波效果。可以用！滤波效果不错，离子非常稳定。
+![滤波图](https://github.com/iontrapnet/WYu-pkuphy/blob/master/%E5%BE%AE%E4%BF%A1%E5%9B%BE%E7%89%87_20180409114859.jpg)
 
 2、电路的力学结构还存在一些问题……之前的焊接容易接触不良。目前的一个想法：
 ![图1](https://github.com/iontrapnet/WYu-pkuphy/blob/master/%E7%BB%98%E5%9B%BE1.png)
